@@ -1,90 +1,104 @@
 # Sayantan Banerjee
 
-**AI Engineer | Agentic Systems · Applied AI · Product Engineering**
+**Applied AI Engineer · Full-Stack & Systems Engineering**
 
-I build intelligent software with a product mindset.
+I build intelligent software systems that solve practical problems.
 
-My work sits at the intersection of **AI engineering, business systems, and thoughtful product design**. I’m interested in more than making a model respond: I want to understand the underlying problem, map the workflow, identify where intelligence creates real value, and engineer a system that people can rely on.
+My work combines **Applied AI, backend engineering, and product development**—from LLM-powered applications and workflow automation to the secure systems behind them.
 
-I approach problems from three angles:
-- **The engineer:** architecture, data flow, integrations, security, reliability, and maintainability.
-- **The product thinker:** user needs, operational friction, adoption, cost, and measurable business outcomes.
-- **The strategist:** first principles, long-term trade-offs, and the wider system around the immediate problem.
+**Knowledge is permanent, but problem-solving is an immediate choice. The choice is yours!**
 
-My working belief: **good technology should make a meaningful problem simpler, not make a simple problem look impressive.**
-
-[Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [GitHub](https://github.com/banerjeesayantan) · [Email](mailto:banerjeebijan14@gmail.com)
+[Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [Email](mailto:banerjeebijan14@gmail.com)
 
 ---
 
-## What I work on
+## What I build
 
-- **Agentic AI & LLM applications** — tool-using agents, retrieval-augmented generation (RAG), knowledge retrieval, and AI-powered workflows.
-- **Backend & platform engineering** — APIs, data modelling, authentication, multi-tenant boundaries, integrations, and server-side policy enforcement.
-- **Workflow automation** — connecting triggers, AI providers, APIs, and background execution into useful operational systems.
-- **Product engineering** — turning a problem into a coherent experience, from architecture and implementation through reliability and iteration.
+- **AI applications** — LLM-powered products, RAG pipelines, AI agents, and intelligent workflows.
+- **Backend systems** — APIs, data models, authentication, multi-tenant architecture, and secure services.
+- **SaaS products** — Full-stack applications, dashboards, subscriptions, and product infrastructure.
+- **Workflow automation** — Event-driven systems, integrations, and background execution.
 
 ## Selected work
 
 ### [AgentBridge AI](https://github.com/banerjeesayantan/agentbridge-ai)
-**A multi-tenant AI customer-support platform**
+**Multi-tenant AI customer-support platform**
 
-Building a support system that brings website chat, knowledge-grounded answers, human escalation, voice workflows, and operational controls together.
+Knowledge-grounded support conversations, RAG, human escalation, voice workflows, and organization-aware access control.
 
-Engineering focus:
-- Organization-scoped knowledge retrieval and RAG.
-- AI support workflows with tools for search, escalation, and conversation handling.
-- Customer widget, operator dashboard, and shared backend.
-- Tenant-aware authorization, usage controls, billing integration, and security boundaries.
+**Built with**
+
+![AgentBridge technology](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,convex,openai,vercel)
+
+Vercel AI SDK · Groq · Clerk · Vapi · Sentry
 
 ### [DeltaFlow](https://github.com/banerjeesayantan/deltaflow)
-**A visual platform for AI-powered workflow automation**
+**Visual AI workflow automation platform**
 
-Building a visual workflow experience that connects triggers, AI models, APIs, and team notifications.
+A visual workflow builder connecting triggers, AI models, APIs, and notifications, with background execution and execution history.
 
-Engineering focus:
-- Node-based workflow composition and connected execution paths.
-- Background execution with Inngest and execution history.
-- PostgreSQL-backed application data and authentication.
-- Integrations across AI providers, HTTP actions, and collaboration tools.
+**Built with**
 
----
+![DeltaFlow technology](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,postgres,prisma,vercel)
 
-## Technology
+Inngest · OpenAI · Anthropic · Google Gemini · Better Auth · Polar
 
-**Languages**  
-TypeScript · JavaScript · Python · C++ · SQL
-
-**Frontend & application**  
-React · Next.js · Tailwind CSS
-
-**Backend & data**  
-Node.js · Convex · PostgreSQL · Prisma · tRPC
-
-**AI & automation**  
-LLM applications · RAG · Embeddings · Vercel AI SDK · OpenAI · Anthropic · Google Gemini · Groq · Inngest
-
-**Platform & engineering**  
-Clerk · Better Auth · Polar · Sentry · Vercel · GitHub Actions · Git
-
-I keep this list focused on technologies used across my projects; it is not a claim of equal depth in every tool.
+[Live project](https://deltaflow-lime.vercel.app)
 
 ---
 
-## How I think about engineering
+## Tech stack
 
-- Start with the problem and the people affected by it.
-- Choose the simplest architecture that can meet the real requirements.
-- Treat security, observability, cost, and failure handling as product concerns.
-- Use AI where it improves an outcome—not simply because AI is available.
-- Prefer systems that can be explained, tested, operated, and improved.
+### Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp" alt="TypeScript, JavaScript, Python, C++" />
+</p>
 
-I’m especially interested in **AI Engineer, Applied AI, Agentic AI, Forward Deployed Engineer, and AI-focused Software Engineering** opportunities where product understanding and hands-on engineering matter equally.
+### Frontend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" alt="React, Next.js, Tailwind CSS, HTML, CSS" />
+</p>
+
+### Backend & data
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,graphql" alt="Node.js, Express, PostgreSQL, Prisma, GraphQL" />
+</p>
+
+### AI & agentic systems
+<p align="left">
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq" />
+</p>
+
+Vercel AI SDK · RAG · Embeddings · AI Agents · Tool Calling
+
+### Cloud, tools & infrastructure
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,github,githubactions,docker,git" alt="Vercel, Cloudflare, GitHub, GitHub Actions, Docker, Git" />
+</p>
+
+**Platform integrations**
+
+Convex · Clerk · Inngest · Vapi · Sentry · Polar · Better Auth
+
+---
+
+## Engineering approach
+
+1. **Understand the problem** — clarify the user, constraints, and desired outcome.
+2. **Find the root cause** — separate symptoms from underlying system issues.
+3. **Design deliberately** — choose architecture and tools based on the actual need.
+4. **Build and validate** — implement in focused steps and test important paths.
+5. **Improve continuously** — strengthen reliability, security, usability, and maintainability.
+
+**Clarity before complexity. Evidence before assumptions. Useful outcomes before technology for its own sake.**
 
 ---
 
 ## Connect
 
-If you're building something useful with AI, exploring a difficult systems problem, or looking for an engineering collaborator, I'd be glad to connect.
+Open to **Applied AI and software engineering opportunities, freelance projects, and meaningful collaborations**.
 
-[LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [Email](mailto:banerjeebijan14@gmail.com)
+[GitHub](https://github.com/banerjeesayantan) · [Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [Email](mailto:banerjeebijan14@gmail.com)
