@@ -1,24 +1,90 @@
-# 💫 About Me:
-👋 Look at me — I'm Sayantan Banerjee<br><br>They said, “Be job-ready.”  <br>I said, “I’m recruiter-ready.” 😎  <br>(One of them literally said, “He’s mine.”🥰)<br><br>- Code wizardry in : "C++ | React | JavaScript | Full Stack" <br>- Build projects that work in production , not just in hope.  <br>- Don’t chase trends —> I solve real problems with clean, scalable code.<br><br>If it runs, it ships.  <br>If it’s boring, I make it fun.<br><br>---<br><br>👀 Let’s connect or collab —> before other claims me.
+# Sayantan Banerjee
 
+**AI Engineer | Agentic Systems · Applied AI · Product Engineering**
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/channels/@me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sayantan-banerjee-7748ab356/?original_referer=https%3A%2F%2Fgithub.com%2F) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/bijansayantan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:banerjeebijan14@gmail.com) 
+I build intelligent software with a product mindset.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat-square&logo=vuedotjs&logoColor=%234FC08D) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=flat-square&logo=angularjs&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=banerjeesayantan&theme=algolia&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=banerjeesayantan&theme=algolia&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=banerjeesayantan&theme=algolia&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+My work sits at the intersection of **AI engineering, business systems, and thoughtful product design**. I’m interested in more than making a model respond: I want to understand the underlying problem, map the workflow, identify where intelligence creates real value, and engineer a system that people can rely on.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=banerjeesayantan&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+I approach problems from three angles:
+- **The engineer:** architecture, data flow, integrations, security, reliability, and maintainability.
+- **The product thinker:** user needs, operational friction, adoption, cost, and measurable business outcomes.
+- **The strategist:** first principles, long-term trade-offs, and the wider system around the immediate problem.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=banerjeesayantan&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+My working belief: **good technology should make a meaningful problem simpler, not make a simple problem look impressive.**
+
+[Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [GitHub](https://github.com/banerjeesayantan) · [Email](mailto:banerjeebijan14@gmail.com)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=banerjeesayantan&icon=0&color=4)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## What I work on
+
+- **Agentic AI & LLM applications** — tool-using agents, retrieval-augmented generation (RAG), knowledge retrieval, and AI-powered workflows.
+- **Backend & platform engineering** — APIs, data modelling, authentication, multi-tenant boundaries, integrations, and server-side policy enforcement.
+- **Workflow automation** — connecting triggers, AI providers, APIs, and background execution into useful operational systems.
+- **Product engineering** — turning a problem into a coherent experience, from architecture and implementation through reliability and iteration.
+
+## Selected work
+
+### [AgentBridge AI](https://github.com/banerjeesayantan/agentbridge-ai)
+**A multi-tenant AI customer-support platform**
+
+Building a support system that brings website chat, knowledge-grounded answers, human escalation, voice workflows, and operational controls together.
+
+Engineering focus:
+- Organization-scoped knowledge retrieval and RAG.
+- AI support workflows with tools for search, escalation, and conversation handling.
+- Customer widget, operator dashboard, and shared backend.
+- Tenant-aware authorization, usage controls, billing integration, and security boundaries.
+
+### [DeltaFlow](https://github.com/banerjeesayantan/deltaflow)
+**A visual platform for AI-powered workflow automation**
+
+Building a visual workflow experience that connects triggers, AI models, APIs, and team notifications.
+
+Engineering focus:
+- Node-based workflow composition and connected execution paths.
+- Background execution with Inngest and execution history.
+- PostgreSQL-backed application data and authentication.
+- Integrations across AI providers, HTTP actions, and collaboration tools.
+
+---
+
+## Technology
+
+**Languages**  
+TypeScript · JavaScript · Python · C++ · SQL
+
+**Frontend & application**  
+React · Next.js · Tailwind CSS
+
+**Backend & data**  
+Node.js · Convex · PostgreSQL · Prisma · tRPC
+
+**AI & automation**  
+LLM applications · RAG · Embeddings · Vercel AI SDK · OpenAI · Anthropic · Google Gemini · Groq · Inngest
+
+**Platform & engineering**  
+Clerk · Better Auth · Polar · Sentry · Vercel · GitHub Actions · Git
+
+I keep this list focused on technologies used across my projects; it is not a claim of equal depth in every tool.
+
+---
+
+## How I think about engineering
+
+- Start with the problem and the people affected by it.
+- Choose the simplest architecture that can meet the real requirements.
+- Treat security, observability, cost, and failure handling as product concerns.
+- Use AI where it improves an outcome—not simply because AI is available.
+- Prefer systems that can be explained, tested, operated, and improved.
+
+I’m especially interested in **AI Engineer, Applied AI, Agentic AI, Forward Deployed Engineer, and AI-focused Software Engineering** opportunities where product understanding and hands-on engineering matter equally.
+
+---
+
+## Connect
+
+If you're building something useful with AI, exploring a difficult systems problem, or looking for an engineering collaborator, I'd be glad to connect.
+
+[LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [Email](mailto:banerjeebijan14@gmail.com)
