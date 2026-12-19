@@ -1,48 +1,57 @@
 # Sayantan Banerjee
 
-**AI Engineer | Agentic Systems · Applied AI · Product Engineering**
+**Applied AI Engineer · Full-Stack & Systems Engineering · Product Thinking**
 
-I build intelligent software with a product mindset.
+I turn complex problems into practical software.
 
-My work sits at the intersection of **AI engineering, business systems, and thoughtful product design**. I’m interested in more than making a model respond: I want to understand the underlying problem, map the workflow, identify where intelligence creates real value, and engineer a system that people can rely on.
+I work across **Artificial Intelligence, software engineering, and business problem-solving**—understanding the real constraint, designing the right system, and building products that make work simpler, faster, and more useful.
 
-I approach problems from three angles:
-- **The engineer:** architecture, data flow, integrations, security, reliability, and maintainability.
-- **The product thinker:** user needs, operational friction, adoption, cost, and measurable business outcomes.
-- **The strategist:** first principles, long-term trade-offs, and the wider system around the immediate problem.
+I don't see engineering as writing code for its own sake. I see it as the discipline of asking better questions, finding the root cause, making sound technical decisions, and delivering a solution people can depend on.
 
-My working belief: **good technology should make a meaningful problem simpler, not make a simple problem look impressive.**
+**Knowledge is permanent, but problem-solving is an immediate choice. The choice is yours!**
 
-[Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [GitHub](https://github.com/banerjeesayantan) · [Email](mailto:banerjeebijan14@gmail.com)
+[Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [Email](mailto:banerjeebijan14@gmail.com)
 
 ---
 
-## What I work on
+## What I bring
 
-- **Agentic AI & LLM applications** — tool-using agents, retrieval-augmented generation (RAG), knowledge retrieval, and AI-powered workflows.
-- **Backend & platform engineering** — APIs, data modelling, authentication, multi-tenant boundaries, integrations, and server-side policy enforcement.
-- **Workflow automation** — connecting triggers, AI providers, APIs, and background execution into useful operational systems.
-- **Product engineering** — turning a problem into a coherent experience, from architecture and implementation through reliability and iteration.
+- **Problem analysis:** Break ambiguous challenges into clear requirements, constraints, root causes, and achievable steps.
+- **Applied AI engineering:** Build LLM-powered applications, retrieval-augmented generation (RAG), tool-using workflows, and AI-assisted experiences.
+- **Full-stack product development:** Turn ideas into usable applications with thoughtful interfaces, APIs, data models, authentication, and integrations.
+- **Backend & systems thinking:** Design services and workflows with attention to security boundaries, reliability, maintainability, and operational needs.
+- **Business-aware engineering:** Connect technical choices to user experience, process efficiency, cost, and the outcome the product is meant to deliver.
+
+## What I build
+
+| Area | Practical solutions |
+| --- | --- |
+| AI products | AI assistants, knowledge-grounded support, agentic workflows, and intelligent product features |
+| Automation | Workflow platforms, API integrations, event-driven processes, and background jobs |
+| SaaS applications | Full-stack web products, dashboards, authentication, billing, and multi-tenant experiences |
+| Backend systems | APIs, data models, access control, integrations, and reliable application foundations |
+
+I aim to choose technology based on the problem—not force a problem to fit a technology.
 
 ## Selected work
 
 ### [AgentBridge AI](https://github.com/banerjeesayantan/agentbridge-ai)
 **A multi-tenant AI customer-support platform**
 
-Building a support system that brings website chat, knowledge-grounded answers, human escalation, voice workflows, and operational controls together.
+A product built around website chat, knowledge-grounded AI responses, human escalation, voice workflows, and operator tools.
 
-Engineering focus:
+**Engineering focus**
 - Organization-scoped knowledge retrieval and RAG.
 - AI support workflows with tools for search, escalation, and conversation handling.
-- Customer widget, operator dashboard, and shared backend.
+- Customer-facing widget, operator dashboard, and shared backend.
 - Tenant-aware authorization, usage controls, billing integration, and security boundaries.
 
 ### [DeltaFlow](https://github.com/banerjeesayantan/deltaflow)
 **A visual platform for AI-powered workflow automation**
 
-Building a visual workflow experience that connects triggers, AI models, APIs, and team notifications.
+A workflow product for connecting triggers, AI models, APIs, and team notifications.
 
-Engineering focus:
+**Engineering focus**
 - Node-based workflow composition and connected execution paths.
 - Background execution with Inngest and execution history.
 - PostgreSQL-backed application data and authentication.
@@ -52,39 +61,42 @@ Engineering focus:
 
 ## Technology
 
-**Languages**  
-TypeScript · JavaScript · Python · C++ · SQL
+The tools I use across my projects:
 
-**Frontend & application**  
-React · Next.js · Tailwind CSS
+**Languages & core development**
 
-**Backend & data**  
-Node.js · Convex · PostgreSQL · Prisma · tRPC
+![Languages and development tools](https://skillicons.dev/icons?i=ts,js,python,cpp)
 
-**AI & automation**  
-LLM applications · RAG · Embeddings · Vercel AI SDK · OpenAI · Anthropic · Google Gemini · Groq · Inngest
+**Frontend & application engineering**
 
-**Platform & engineering**  
-Clerk · Better Auth · Polar · Sentry · Vercel · GitHub Actions · Git
+![Frontend tools](https://skillicons.dev/icons?i=react,nextjs,tailwind)
 
-I keep this list focused on technologies used across my projects; it is not a claim of equal depth in every tool.
+**Backend, data & infrastructure**
 
----
+![Backend and infrastructure tools](https://skillicons.dev/icons?i=nodejs,postgres,prisma,git,github,vercel)
 
-## How I think about engineering
+**AI & platform ecosystem**
 
-- Start with the problem and the people affected by it.
-- Choose the simplest architecture that can meet the real requirements.
-- Treat security, observability, cost, and failure handling as product concerns.
-- Use AI where it improves an outcome—not simply because AI is available.
-- Prefer systems that can be explained, tested, operated, and improved.
+LLM applications · RAG · Embeddings · Vercel AI SDK · OpenAI · Anthropic · Google Gemini · Groq · Convex · Inngest · Clerk · Better Auth · Polar · Sentry
 
-I’m especially interested in **AI Engineer, Applied AI, Agentic AI, Forward Deployed Engineer, and AI-focused Software Engineering** opportunities where product understanding and hands-on engineering matter equally.
+*This is a curated snapshot of technologies used across my work, not a claim of equal depth in every tool.*
 
 ---
 
-## Connect
+## How I solve problems
 
-If you're building something useful with AI, exploring a difficult systems problem, or looking for an engineering collaborator, I'd be glad to connect.
+1. **Understand the real problem** — identify who is affected, what is failing, and why it matters.
+2. **Find the root cause** — separate symptoms from constraints, assumptions, and underlying system issues.
+3. **Design the solution** — evaluate trade-offs and choose an architecture that fits the actual need.
+4. **Build and validate** — implement in focused steps, test important paths, and learn from real usage.
+5. **Improve the system** — strengthen reliability, security, usability, and maintainability over time.
 
-[LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [Email](mailto:banerjeebijan14@gmail.com)
+My engineering principles are simple: clarity before complexity, evidence before assumptions, and useful outcomes before technology for its own sake.
+
+## Let's solve something meaningful
+
+Have a product idea, a workflow that needs automation, or a technical problem that needs a thoughtful solution?
+
+I'm open to **AI and software engineering opportunities, freelance projects, and collaborations** where strong problem understanding and hands-on engineering can make a difference.
+
+[Explore my work](https://github.com/banerjeesayantan) · [View my portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [Email me](mailto:banerjeebijan14@gmail.com)
