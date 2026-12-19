@@ -6,8 +6,6 @@ I build intelligent software systems that solve practical problems.
 
 My work combines **Applied AI, backend engineering, and product development**—from LLM-powered applications and workflow automation to the secure systems behind them.
 
-**Knowledge is permanent, but problem-solving is an immediate choice. The choice is yours!**
-
 [Portfolio](https://portfolio-git-main-banerjeesayantans-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sayantan-banerjee-7748ab356/) · [Email](mailto:banerjeebijan14@gmail.com)
 
 ---
